@@ -56,3 +56,24 @@ input[type="submit"] {
     padding: .375rem 1rem;
     margin-top: 10px;
 }
+.add-link {
+    display: inline-block;
+    margin: 1rem;
+}
+
+.records {
+    width: calc(100% - 2rem);
+    margin: 1rem;
+    border-collapse: collapse;
+}
+
+.records th,
+.records td {
+    padding: .75rem;
+    border: solid 1px lightgrey;
+    text-align: left;
+}
+
+.records th {
+    background-color: #f5f8fa;
+}
